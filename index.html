@@ -1,0 +1,557 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Umar Izzuddin (ideeyn) -- Mobile & Full-Stack Systems Engineer</title>
+  <meta name="description"
+    content="Portfolio & architecture case studies by Umar Izzuddin Abdul Aziz -- .NET 10, SQL Server, Flutter, and self-hosted Linux/Docker infrastructure." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://ideeyn.github.io/" />
+  <meta property="og:title" content="Umar Izzuddin (ideeyn) -- Mobile & Full-Stack Systems Engineer" />
+  <meta property="og:description"
+    content="Portfolio & architecture case studies -- .NET 10, SQL Server, Flutter, and self-hosted Linux/Docker infrastructure." />
+  <meta property="og:image" content="https://github.com/ideeyn.png?size=480" />
+  <meta name="twitter:card" content="summary" />
+  <link rel="icon" type="image/svg+xml" href="assets/ideeyn_icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+  <div class="split-layout">
+    <!-- left side stays fixed while scrolling on desktop -->
+    <aside class="sidebar">
+      <div class="sidebar-top">
+        <div class="sidebar-head">
+          <img class="hero-avatar" src="https://github.com/ideeyn.png?size=240" alt="Umar Izzuddin" width="72"
+            height="72" loading="eager" />
+          <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme"
+            title="Toggle theme">◐</button>
+        </div>
+
+        <h1 class="sidebar-name">Umar Izzuddin</h1>
+        <p class="sidebar-role">Mobile & Full-Stack Systems Engineer</p>
+        <p class="sidebar-bio">
+          I build server-driven systems (<code>.NET 10</code>, <code>SQL Server</code>), offline-capable
+          <code>Flutter</code> apps, and hardened <code>Linux/Docker</code> infrastructure. Most of my work focuses on
+          system modernization, practical security, third-party integrations, and gradual live migrations.
+        </p>
+
+        <div class="mini-stats">
+          <span><strong>30k+</strong> users served</span>
+          <span><strong>3+ yrs</strong> experience</span>
+          <span><strong>4</strong> intl certs</span>
+        </div>
+
+        <nav class="side-nav" aria-label="Section navigation">
+          <a href="#systems" class="side-link active"><span class="nav-line"></span>Systems</a>
+          <a href="#experience" class="side-link"><span class="nav-line"></span>Experience</a>
+          <a href="#apps" class="side-link"><span class="nav-line"></span>Shipped Apps</a>
+          <a href="#credentials" class="side-link"><span class="nav-line"></span>Credentials</a>
+          <a href="#stack" class="side-link"><span class="nav-line"></span>Stack</a>
+        </nav>
+      </div>
+
+      <div class="sidebar-bottom">
+        <div class="social-row">
+          <a class="link-btn pop-hover-btn" href="https://github.com/ideeyn" target="_blank" rel="noopener"
+            data-pop-url="https://github.com/ideeyn" data-pop-label="github.com/ideeyn">GitHub</a>
+          <a class="link-btn pop-hover-btn" href="https://www.linkedin.com/in/umar-izzuddin-indonesia" target="_blank"
+            rel="noopener" data-pop-url="https://www.linkedin.com/in/umar-izzuddin-indonesia"
+            data-pop-label="linkedin.com/in/umar-izzuddin-indonesia">LinkedIn</a>
+          <a class="link-btn pop-hover-btn" href="mailto:ideeynstudio@gmail.com"
+            data-pop-url="mailto:ideeynstudio@gmail.com" data-pop-copy="ideeynstudio@gmail.com"
+            data-pop-label="ideeynstudio@gmail.com">Email</a>
+          <a class="link-btn pop-hover-btn cv-pill" href="assets/ideeyn_cv_2026_12_17.pdf"
+            download="ideeyn_cv_2026_12_17.pdf" data-pop-url="assets/ideeyn_cv_2026_12_17.pdf"
+            data-pop-download="true" data-pop-label="ideeyn_cv_2026_12_17.pdf">CV <svg width="13" height="13"
+              viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"
+              stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+              <polyline points="7 10 12 15 17 10" />
+              <line x1="12" y1="15" x2="12" y2="3" />
+            </svg></a>
+        </div>
+        <p class="sidebar-foot">© <span id="year"></span> ideeyn</p>
+      </div>
+    </aside>
+
+    <main class="content">
+      <section id="systems" class="pane-section">
+        <div class="pane-head">
+          <div>
+            <h2>Architecture Case Studies</h2>
+            <p class="muted">Real systems I built and shipped to production, sanitized to show the constraints,
+              tradeoffs, amd why I picked them.</p>
+          </div>
+        </div>
+        <div id="filter-bar" class="filter-bar" role="tablist" aria-label="Filter projects by domain"></div>
+        <div id="repo-grid" class="repo-list"></div>
+      </section>
+
+      <section id="experience" class="pane-section">
+        <div class="pane-head">
+          <div>
+            <h2>Experience</h2>
+            <p class="muted">Where I worked and what I actually shipped there.</p>
+          </div>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <div>
+                <h3>Osbond Gym</h3>
+                <p class="timeline-role">Mobile & Full-Stack Engineer · Jakarta, Indonesia</p>
+              </div>
+              <span class="tag">Jul 2025 - Present</span>
+            </div>
+            <p class="muted">Migrated a 25k-user gym app from Ionic to Flutter, gradually shifting the whole stack to
+              a server-driven (.NET, SQL Server) architecture under live traffic pressure. Also built an internal
+              HR & ops app from scratch, and hardened our self-hosted Linux/Docker/NGINX setup.</p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <div>
+                <h3>Inovasy</h3>
+                <p class="timeline-role">Mobile Developer (Contract) · Bekasi, Indonesia</p>
+              </div>
+              <span class="tag">Mar 2025 - May 2025</span>
+            </div>
+            <p class="muted">Took a short .NET MAUI contract to build a managerial reporting app wired to the OpenAI
+              API, shipped to Google Play closed testing.</p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <div>
+                <h3>Minamas Plantation <span class="muted">· SD Guthrie (Sime Darby)</span></h3>
+                <p class="timeline-role">Mobile & Backend Developer (Internship) · Jakarta, Indonesia</p>
+              </div>
+              <span class="tag">Jul 2024 - Dec 2024</span>
+            </div>
+            <p class="muted">Built 3 internal enterprise apps end-to-end with Flutter, .NET, and SQL Server. Covered
+              offline plantation maps (Python shapefile pipeline), KPI dashboards with native Kotlin home widgets, and
+              offline harvest manifests with Bluetooth thermal printing.</p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <div>
+                <h3>Dimensi Grup Indonesia</h3>
+                <p class="timeline-role">Mobile Developer (Freelance) · Bekasi, Indonesia</p>
+              </div>
+              <span class="tag">Nov 2023 - Jan 2024</span>
+            </div>
+            <p class="muted">Shipped a multi-role survey map app to Google Play with custom markers and a zero-cost
+              Firebase setup.</p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <div>
+                <h3>Minamas Plantation <span class="muted">· SD Guthrie (Sime Darby)</span></h3>
+                <p class="timeline-role">Mobile Developer (Freelance) · Remote</p>
+              </div>
+              <span class="tag">Aug 2023 - Oct 2023</span>
+            </div>
+            <p class="muted">Built a GPS-geofenced attendance app wired to corporate Active Directory, initially shipped
+              via internal IIS and later published to the App Store.</p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-top">
+              <div>
+                <h3>Lauwba Techno Indonesia</h3>
+                <p class="timeline-role">Flutter Developer (Internship) · Yogyakarta, Indonesia</p>
+              </div>
+              <span class="tag">Jun 2023 - Jul 2023</span>
+            </div>
+            <p class="muted">Turned 44 Figma screens into a working Flutter scheduling app hooked up to a Laravel REST
+              API.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- home.js hides anything past the first 4 cards behind a "+N more" toggle -->
+      <section id="apps" class="pane-section">
+        <div class="pane-head">
+          <div>
+            <h2>Shipped Applications</h2>
+            <p class="muted">Apps I built for public stores and internal company use.</p>
+          </div>
+        </div>
+
+        <div id="apps-wrap" class="app-wrap">
+          <article class="app-card app-card-wide">
+            <div class="cert-top">
+              <span class="tag">Fitness</span>
+              <div class="app-links">
+                <button class="store-btn" type="button" aria-label="Google Play link" title="Google Play"
+                  data-pop-url="https://play.google.com/store/apps/details?id=com.osbond"
+                  data-pop-label="play.google.com/.../com.osbond">
+                  <img src="assets/logos/google_play.svg" alt="" width="16" height="16" />
+                </button>
+                <button class="store-btn" type="button" aria-label="App Store link" title="App Store"
+                  data-pop-url="https://apps.apple.com/app/id6657970034"
+                  data-pop-label="apps.apple.com/app/id6657970034">
+                  <img src="assets/logos/app_store.svg" alt="" width="16" height="16" />
+                </button>
+              </div>
+            </div>
+            <h3>Fitness Membership & Marketplace</h3>
+            <p class="muted">Multi-role Flutter app for members, trainers, instructors, and staff. It handles
+              memberships, rotating QR check-ins & class bookings, and an in-app marketplace.</p>
+          </article>
+
+          <article class="app-card app-card-wide">
+            <div class="cert-top">
+              <span class="tag">HR & Ops</span>
+              <div class="app-links">
+                <button class="store-btn" type="button" aria-label="Google Play link" title="Google Play"
+                  data-pop-url="https://play.google.com/store/apps/details?id=com.osbondgym.ois_app"
+                  data-pop-label="play.google.com/.../ois_app">
+                  <img src="assets/logos/google_play.svg" alt="" width="16" height="16" />
+                </button>
+                <button class="store-btn" type="button" aria-label="App Store link" title="App Store"
+                  data-pop-url="https://apps.apple.com/app/ois/id6754307338"
+                  data-pop-label="apps.apple.com/app/ois/id6754307338">
+                  <img src="assets/logos/app_store.svg" alt="" width="16" height="16" />
+                </button>
+              </div>
+            </div>
+            <h3>Workforce HR & Operations</h3>
+            <p class="muted">Company-wide Flutter app for geofenced attendance, multi-level approvals & task
+              delegation, payroll & commission tracking, and sales CRM.</p>
+          </article>
+
+          <article class="app-card">
+            <div class="cert-top">
+              <span class="tag">Field Logistics</span>
+              <div class="app-links">
+                <button class="store-btn store-btn-internal" type="button" aria-label="Deployment info"
+                  title="Internal Enterprise App"
+                  data-pop-note="Private enterprise APK -- distributed internally via IIS">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <h3>Offline Harvest Manifest</h3>
+            <p class="muted">Offline-first transport manifest used across remote plantation estates -- local
+              master-data sync, queued offline uploads, QR data exchange, and Bluetooth printing.</p>
+          </article>
+
+          <article class="app-card">
+            <div class="cert-top">
+              <span class="tag">GIS & Survey</span>
+              <div class="app-links">
+                <button class="store-btn" type="button" aria-label="Google Play link" title="Google Play"
+                  data-pop-url="https://play.google.com/store/apps/details?id=com.dimensi.dimensi_map"
+                  data-pop-label="play.google.com/.../dimensi_map">
+                  <img src="assets/logos/google_play.svg" alt="" width="16" height="16" />
+                </button>
+              </div>
+            </div>
+            <h3>Spatial Survey Map</h3>
+            <p class="muted">Flutter map app with role-based access, custom markers, photo uploads, and a zero-cost
+              Firebase setup.</p>
+          </article>
+
+          <article class="app-card">
+            <div class="cert-top">
+              <span class="tag">Attendance</span>
+              <div class="app-links">
+                <button class="store-btn" type="button" aria-label="App Store link" title="App Store"
+                  data-pop-url="https://apps.apple.com/id/app/emas-head-office/id6468922140"
+                  data-pop-label="apps.apple.com/.../id6468922140">
+                  <img src="assets/logos/app_store.svg" alt="" width="16" height="16" />
+                </button>
+              </div>
+            </div>
+            <h3>Corporate GPS Attendance</h3>
+            <p class="muted">Geofenced daily check-in app tied to corporate Active Directory login.</p>
+          </article>
+
+          <article class="app-card">
+            <div class="cert-top">
+              <span class="tag">AI Reporting</span>
+              <div class="app-links">
+                <button class="store-btn" type="button" aria-label="Google Play closed testing info"
+                  title="Google Play (Closed Testing)"
+                  data-pop-note="Contract deliverable -- shipped to Google Play closed testing">
+                  <img src="assets/logos/google_play.svg" alt="" width="16" height="16" />
+                </button>
+              </div>
+            </div>
+            <h3>AI Managerial Reporting</h3>
+            <p class="muted">.NET MAUI reporting dashboard wired directly to OpenAI for quick managerial summaries.</p>
+          </article>
+
+          <article class="app-card app-card-wide">
+            <div class="cert-top">
+              <span class="tag">Offline GIS</span>
+              <div class="app-links">
+                <button class="store-btn store-btn-internal" type="button" aria-label="Deployment info"
+                  title="Internal Enterprise App"
+                  data-pop-note="Private enterprise APK -- distributed internally via IIS">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <h3>Offline Geospatial Field Map</h3>
+            <p class="muted">Offline plantation map without Google Maps fees -- converted raw .shp polygons via
+              Python into lightweight chunks the Flutter app renders offline.</p>
+          </article>
+
+          <article class="app-card">
+            <div class="cert-top">
+              <span class="tag">KPI & Widgets</span>
+              <div class="app-links">
+                <button class="store-btn store-btn-internal" type="button" aria-label="Deployment info"
+                  title="Internal Enterprise App"
+                  data-pop-note="Private enterprise APK -- distributed internally via IIS">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <rect x="3" y="11" width="18" height="11" rx="2" />
+                    <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+            <h3>KPI Reporting & Home Widgets</h3>
+            <p class="muted">Managerial KPI charts with native Kotlin home-screen widgets and background sync.</p>
+          </article>
+        </div>
+
+        <div class="tool-strip">
+          <span class="stack-label">Dev Tools</span>
+          <div class="tool-row">
+            <div class="tool-main">
+              <div class="tool-meta">
+                <strong>Google Antigravity Usage</strong>
+                <span class="cert-date">· 10k+ downloads & installs</span>
+              </div>
+              <p class="muted">Simple, lightweight local status-bar tracker for Antigravity model quotas.</p>
+            </div>
+            <div class="app-links">
+              <button class="store-btn" type="button" aria-label="VS Code Marketplace link" title="VS Code Marketplace"
+                data-pop-url="https://marketplace.visualstudio.com/items?itemName=ideeyn.antigravity-usage"
+                data-pop-label="marketplace.visualstudio.com/.../antigravity-usage">
+                <img src="assets/logos/vscode.svg" alt="" width="16" height="16" />
+              </button>
+              <button class="store-btn" type="button" aria-label="Open VSX Registry link" title="Open VSX Registry"
+                data-pop-url="https://open-vsx.org/extension/ideeyn/antigravity-usage"
+                data-pop-label="open-vsx.org/extension/ideeyn/antigravity-usage">
+                <img src="assets/logos/open_vsx.svg" alt="" width="16" height="16" />
+              </button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- home.js clones these 4 once at runtime so the marquee loops cleanly -->
+      <section id="credentials" class="pane-section">
+        <div class="pane-head">
+          <div>
+            <h2>Verified Credentials</h2>
+            <p class="muted">International certifications and assessments you can verify:</p>
+          </div>
+          <div class="rail-controls">
+            <button class="rail-btn" type="button" data-marquee="certs-marquee" data-dir="-1"
+              aria-label="Previous credential">‹</button>
+            <button class="rail-btn" type="button" data-marquee="certs-marquee" data-dir="1"
+              aria-label="Next credential">›</button>
+          </div>
+        </div>
+
+        <div id="certs-marquee" class="marquee" aria-label="Verified credentials">
+          <div id="certs-rail" class="marquee-track">
+            <a class="rail-card cert-link" href="https://www.credential.net/145173959" target="_blank" rel="noopener">
+              <div class="cert-top">
+                <span class="cert-issuer">
+                  <img class="cert-logo" src="assets/logos/google_play.svg" alt="" width="18" height="18" />
+                  <span class="tag">Google Play</span>
+                </span>
+                <span class="cert-date">Valid to May 2028</span>
+              </div>
+              <h3>Google Play Store Listing Certificate</h3>
+              <p class="muted">Google Play Academy · ID: <code>145173959</code></p>
+            </a>
+
+            <a class="rail-card cert-link" href="https://androidatc.com/_transcript.php" target="_blank" rel="noopener">
+              <div class="cert-top">
+                <span class="cert-issuer">
+                  <img class="cert-logo" src="assets/logos/android_atc.svg" alt="" width="18" height="18" />
+                  <span class="tag">Android ATC</span>
+                </span>
+                <span class="cert-date">Valid to May 2028</span>
+              </div>
+              <h3>Flutter Certified Application Developer</h3>
+              <p class="muted">Android ATC · ID: <code>ATCW10001737</code></p>
+            </a>
+
+            <a class="rail-card cert-link" href="https://www.credly.com/users/ideeynstudio" target="_blank"
+              rel="noopener">
+              <div class="cert-top">
+                <span class="cert-issuer">
+                  <img class="cert-logo" src="assets/logos/credly.svg" alt="" width="18" height="18" />
+                  <span class="tag">Credly</span>
+                </span>
+                <span class="cert-date">Valid to Jun 2028</span>
+              </div>
+              <h3>Flutter Developer SME</h3>
+              <p class="muted">Edchart × Credly · ID: <code>CF00835286</code></p>
+            </a>
+
+            <div class="rail-card">
+              <div class="cert-top">
+                <span class="cert-issuer">
+                  <img class="cert-logo cert-logo-wide" src="assets/logos/ielts.svg" alt="" width="36" height="18" />
+                  <span class="tag">IDP IELTS</span>
+                </span>
+                <span class="cert-date">Valid to Jun 2027</span>
+              </div>
+              <h3>IELTS General Training (Band 6.0 / CEFR B2)</h3>
+              <p class="muted">IDP IELTS · TRF available on request</p>
+            </div>
+          </div>
+        </div>
+
+        <details class="more-certs">
+          <summary class="more-toggle">Earlier training & learning path (4)</summary>
+          <div class="trace-list">
+            <div class="trace-item">
+              <div class="trace-meta">
+                <strong>Flutter & Dart -- The Complete Guide (30h)</strong>
+                <span class="muted">Udemy / Academind · May 2025</span>
+              </div>
+              <p class="muted">Started back in 2023, left it halfway, then finished it in 2025 as a refresher right
+                before I sat the international Flutter exams.</p>
+            </div>
+            <div class="trace-item">
+              <div class="trace-meta">
+                <strong>Flutter Training (Intermediate)</strong>
+                <span class="muted">Lauwba Techno · 2023</span>
+              </div>
+              <p class="muted">Before this I was mostly a UI-only guy -- this is where I started wiring screens to real
+                REST APIs and building backend endpoints myself</p>
+            </div>
+            <div class="trace-item">
+              <div class="trace-meta">
+                <strong>Flutter 32-Hour Intensive Training</strong>
+                <span class="muted">IDN.ID Training Center · Jan 2023</span>
+              </div>
+              <p class="muted">My first proper Flutter bootcammp.</p>
+            </div>
+            <div class="trace-item">
+              <div class="trace-meta">
+                <strong>Ethical Hacking (CEH) Training</strong>
+                <span class="muted">Course-Net Indonesia · Aug 2022</span>
+              </div>
+              <p class="muted">Where I first learned how systems actually stay secure</p>
+            </div>
+          </div>
+        </details>
+      </section>
+
+      <section id="stack" class="pane-section">
+        <div class="pane-head">
+          <div>
+            <h2>Core Stack</h2>
+            <p class="muted">Tools I actually use in production</p>
+          </div>
+        </div>
+        <div class="stack-rows">
+          <div class="stack-row">
+            <span class="stack-label">Backend & Data</span>
+            <div class="tag-row">
+              <span class="tag">.NET / C#</span>
+              <span class="tag">SQL Server (T-SQL)</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">Firebase</span>
+              <span class="tag">Python</span>
+              <span class="tag">Laravel / PHP</span>
+            </div>
+          </div>
+          <div class="stack-row">
+            <span class="stack-label">Mobile & Client</span>
+            <div class="tag-row">
+              <span class="tag">Flutter / Dart</span>
+              <span class="tag">Riverpod</span>
+              <span class="tag">SQLite / Hive</span>
+              <span class="tag">.NET MAUI</span>
+              <span class="tag">Kotlin</span>
+            </div>
+          </div>
+          <div class="stack-row">
+            <span class="stack-label">Infra & Ops</span>
+            <div class="tag-row">
+              <span class="tag">Linux</span>
+              <span class="tag">Docker</span>
+              <span class="tag">NGINX</span>
+              <span class="tag">S3 Object Storage</span>
+              <span class="tag">IIS</span>
+              <span class="tag">Codemagic</span>
+              <span class="tag">GitHub Actions</span>
+              <span class="tag">Git</span>
+            </div>
+          </div>
+          <div class="stack-row">
+            <span class="stack-label">Integrations</span>
+            <div class="tag-row">
+              <span class="tag">Xendit</span>
+              <span class="tag">Verihubs / Meta</span>
+              <span class="tag">SMTP Relay</span>
+              <span class="tag">Google OAuth</span>
+              <span class="tag">Active Directory</span>
+              <span class="tag">OpenAI / Mistral</span>
+              <span class="tag">Visbody 3D Scanner</span>
+              <span class="tag">FCM</span>
+              <span class="tag">Bluetooth ESC/POS</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="languages" class="pane-section">
+        <div class="pane-head">
+          <div>
+            <h2>Languages</h2>
+          </div>
+        </div>
+        <div class="tag-row">
+          <button class="tag lang-btn" type="button"
+            data-pop-note="IELTS General Training · Band 6.0 (CEFR B2) · TRF available on request<br><br>I took this in Jun 2025, comfortable using it daily for work since then.">English
+            (CEFR B2)</button>
+          <button class="tag lang-btn" type="button"
+            data-pop-note="BBA fully in Arabic · IMSIU Riyadh, Saudi Arabia (Jakarta branch)<br><br>I studied there for 4 years (2021-2024) and graduated with a 4.61 / 5.0 GPA.">Arabic
+            (Near-Native)</button>
+          <button class="tag lang-btn" type="button"
+            data-pop-note="My mother tongue -- I was born and raised in Indonesia">Indonesian (Native)</button>
+          <button class="tag lang-btn" type="button"
+            data-pop-note="Closely related to Indonesian -- comfortable with Malay-speaking people">Malay
+            (Conversational)</button>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="js/repos.js"></script>
+  <script src="js/home.js"></script>
+</body>
+
+</html>

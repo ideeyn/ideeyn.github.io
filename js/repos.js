@@ -1,0 +1,98 @@
+// Single source of truth for published portfolio repos.
+// Also acts as the strict allowlist for pages/view.html?repo=<slug>.
+
+window.PORTFOLIO_OWNER = "ideeyn";
+
+window.PORTFOLIO_REPOS = [
+  {
+    slug: "sql-first-marketplace",
+    hook: "2 databases -> 1",
+    title: "Multi-Warehouse Marketplace",
+    summary: "I moved a fragile two-database setup into one transactional SQL Server backend so stock locking, checkout, and payment webhooks are all integrated in one place.",
+    tags: ["SQL", ".NET", "Backend"],
+    branch: "main",
+  },
+  {
+    slug: "unified-identity-auth",
+    hook: "OTP cost: once per account",
+    title: "Merging Legacy Accounts Live",
+    summary: "How I migrated scattered legacy logins into one account without breaking live users, cut WhatsApp OTP costs down to once per account lifetime, and moved ongoing verification to email / OAuth",
+    tags: ["SQL", ".NET", "Security"],
+    branch: "main",
+  },
+  {
+    slug: "dotnet-reflection-client-codegen",
+    hook: "Typed clients from controllers",
+    title: "Typed API Client Generator",
+    summary: "A .NET reflection generator I built, emitting full typed Flutter and Laravel API clients straight from controllers. it comes with API versioning, deprecation flags, and loud lint/runtime checks when contracts drift.",
+    tags: [".NET", "Flutter", "Tooling"],
+    branch: "main",
+  },
+  {
+    slug: "server-driven-streak-engine",
+    hook: "0 extra tables",
+    title: "Zero-Table Streak & Gamification",
+    summary: "Weekly streaks and unlockable card themes computed on the fly from indexed check-in logs. I designed this with no extra tables, added grace freezes, and kept Flutter as a thin cached renderer.",
+    tags: ["SQL", ".NET", "Flutter"],
+    branch: "main",
+  },
+  {
+    slug: "offline-signed-qr-checkin",
+    hook: "Works with no signal",
+    title: "Offline Rotating QR",
+    summary: "Some sites just have bad signal, so phones fail to scan in. I flipped the flow instead, so the app shows a rotating QR and the gate scans it. Going offline trades off some security, here is my practical take on handling them",
+    tags: ["Flutter", ".NET", "SQL", "Security", "Offline"],
+    branch: "main",
+  },
+  {
+    slug: "hmac-rotating-session",
+    hook: "Tiny, server-checked tokens",
+    title: "Lightweight Session Tokens",
+    summary: "When your backend is already stateful, depending on your constraints, full JWT libraries might add weight you don't really need. So I went with a minimal HMAC session setup instead, keeping tokens tiny, server-checked, and easy to rotate.",
+    tags: [".NET", "Security"],
+    branch: "main",
+  },
+  {
+    slug: "vps-nginx-dotnet-s3",
+    hook: "3 VPS -> 2 hardened hosts",
+    title: "VPS Hardening & Consolidation",
+    summary: "Our team inherited 3 undocumented VPS servers. I mapped out what was running, consolidated them down to 2 hardened docker hosts behind a private VLAN and NGINX TLS, with admin access kept over SSH tunnels",
+    tags: ["Infra", ".NET", "Security"],
+    branch: "main",
+  },
+  {
+    slug: "rag-based-faq-chatbot",
+    hook: "Grounded answers, low token cost",
+    title: "RAG-Based FAQ Chatbot",
+    summary: "Dumping the whole FAQ handbook into an LLM burns tokens and hurts accuracy. I stored embeddings in our existing SQL Server, standardized messy questions, and tailored the reply from strong matches",
+    tags: [".NET", "SQL", "AI"],
+    branch: "main",
+  },
+  {
+    slug: "flutter-offline-first-sync",
+    hook: "Remote plantation, dead zone",
+    title: "Offline-First Data Sync",
+    summary: "Estate crews submit multi-photo forms and print slips offline. I cached master data locally and added a background upload queue isolated per user, so drafts survive app kills",
+    tags: ["Flutter", "Offline"],
+    branch: "main",
+    wip: true,
+  },
+  {
+    slug: "flutter-offline-geofence-renderer",
+    hook: "No Maps SDK, remote plantations",
+    title: "Offline Map & Geofence Renderer",
+    summary: "Google Maps adds fees and lacks estate polygons. Plantations' raw shapefiles are too heavy to bundle, so I compressed them into small downloadable chunks and rendered them on a Flutter canvas with local geofencing",
+    tags: ["Flutter", "Offline"],
+    branch: "main",
+    wip: true,
+  },
+  {
+    slug: "sql-transactional-outbox",
+    hook: "Reliable push, no extra broker",
+    title: "SQL Transactional Outbox",
+    summary: "When Firebase blips, fire-and-forget notifications get lost. But a full message broker didn't fit our scale yet, so how do I handle retries and batching using only SQL Server?",
+    tags: ["SQL", ".NET", "Backend"],
+    branch: "main",
+    wip: true,
+  },
+];

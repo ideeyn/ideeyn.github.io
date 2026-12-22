@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Study -- ideeyn</title>
+  <link rel="icon" type="image/svg+xml" href="../assets/ideeyn_icon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link id="hljs-theme" rel="stylesheet" href="https://cdn.jsdelivr.net/npm/highlight.js@11.11.1/styles/github-dark.min.css" integrity="sha384-wH75j6z1lH97ZOpMOInqhgKzFkAInZPPSPlZpYKYTOqsaizPvhQZmAtLcPKXpLyH" crossorigin="anonymous" />
+  <script>
+    (function () {
+      var t = localStorage.getItem("theme");
+      if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      if (t === "light") {
+        var l = document.getElementById("hljs-theme");
+        l.crossOrigin = "anonymous";
+        l.integrity = "sha384-eFTL69TLRZTkNfYZOLM+G04821K1qZao/4QLJbet1pP4tcF+fdXq/9CdqAbWRl/L";
+        l.href = "https://cdn.jsdelivr.net/npm/highlight.js@11.11.1/styles/github.min.css";
+      }
+    })();
+  </script>
+  <link rel="stylesheet" href="../css/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a href="../" class="brand">
+        <span>← ideeyn</span>
+      </a>
+      <nav class="nav">
+        <a id="gh-repo-link" class="btn btn-secondary btn-sm" href="https://github.com/ideeyn" target="_blank" rel="noopener">View Code on GitHub ↗</a>
+        <button id="theme-toggle" class="icon-btn" type="button" aria-label="Toggle color theme" title="Toggle theme">◐</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container viewer-wrap">
+    <div id="viewer-meta" class="viewer-meta"></div>
+    <article id="markdown-root" class="markdown-body">
+      <p class="muted">Loading write-up...</p>
+    </article>
+  </main>
+
+  <footer class="footer container">
+    <a href="../">← Back to all case studies</a>
+    <span class="muted">ideeyn</span>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js" integrity="sha384-H+hy9ULve6xfxRkWIh/YOtvDdpXgV2fmAGQkIDTxIgZwNoaoBal14Di2YTMR6MzR" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/dompurify@3.5.2/dist/purify.min.js" integrity="sha384-Zde7GXYEqivtf6MDEdlJYlSvFw8HvMuFNe97MxA/ZaALvsMNSB/+vUheqcIZyTlL" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/highlight.js@11.11.1/lib/common.min.js" integrity="sha384-G1iI5trr0DuWJ4NYPelg1hUJ294nf3Zswb/slEY9TdRDWg+AAog8pt8symR7wDpZ" crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@11.17.2/dist/mermaid.min.js" integrity="sha384-EOXBFmc3gx5mb+vn0vPvvGqACToJD24hhacX5Yx+8NUUQrHIle/Qi5Bg9o3zKwW2" crossorigin="anonymous"></script>
+  <script src="../js/repos.js"></script>
+  <script src="../js/viewer.js"></script>
+</body>
+</html>
